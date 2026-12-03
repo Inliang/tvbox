@@ -8,13 +8,17 @@ name: build-jmgo-resigned
 # ⚠️ 重要代价：重签后 APK 不再使用官方签名，官方 runtime 模块
 # （Python / Node / QuickJS / MPV / BD-J / Thunder）与宿主 APK 的签名校验
 # 会不一致而失效；常规直链点播播放通常仍可用。
-# 触发：仅 workflow_dispatch（避免每次 push 都跑耗时的 apktool 流程）。
+#
+# ⛔ 已停用（2026-12-03 用户决策）：重签版没有 UI 横条版之外的独有能力——
+# 两者同为 jmgo 重签、包名同为 com.jmgo.android.tv、桌面名同为「JMGO 兼容版」、
+# runtime 模块同样失效；UI 版还多出横条按钮与 64 位产物。后续只发官方签名版与 UI 版。
+# 已发布的重签版 Release 全部保留、不删除；本文件保留作历史与恢复基线，job 已禁用。
 
 on:
   workflow_dispatch:
     inputs:
       build_resigned:
-        description: '构建重签改造版（桌面名改为 JMGO 兼容版）'
+        description: '（已停用）重签改造版；恢复构建请先删掉 build job 的 if: false'
         type: boolean
         required: false
         default: true
@@ -35,6 +39,7 @@ env:
 
 jobs:
   build:
+    if: false   # 2026-12-03 起停用；恢复时删除本行即可（已发布 Release 不受影响）
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
