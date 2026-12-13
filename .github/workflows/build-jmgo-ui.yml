@@ -1,6 +1,6 @@
 name: build-jmgo-ui
 
-# UI 改造通道：在官方 FongMi/Release 5.9.0 的 leanback 包基础上，
+# UI 改造通道：在官方 FongMi/Release 5.9.3 的 leanback 包基础上，
 # 把首页「历史 / 直播 / 搜索 / 推送 / 收藏 / 设置」6 个功能按钮从
 # 100dp x 100dp 的正方形（图标在上、文字在下）改成横向长方形
 # （图标在左、文字在右、高度 56dp），减少占用的垂直空间。
@@ -10,9 +10,9 @@ name: build-jmgo-ui
 #
 # 单 Release 合并发布（用户 2026-11-13 要求）：一次构建同时产出 32 位（armeabi-v7a）
 # 与 64 位（arm64-v8a）两个 APK，合并到**同一个 Release** 发布，描述把两个架构写在一起。
-# 两个产物文件名：JMGO-Compatible-5.9.0-horizontal-ui.apk（32 位，无后缀）与
-# JMGO-Compatible-5.9.0-horizontal-ui-arm64.apk（64 位）。
-# 上游 5.9.0 同时提供 leanback-armeabi_v7a.apk 与 leanback-arm64_v8a.apk。
+# 两个产物文件名：JMGO-Compatible-5.9.3-horizontal-ui.apk（32 位，无后缀）与
+# JMGO-Compatible-5.9.3-horizontal-ui-arm64.apk（64 位）。
+# 上游 5.9.3 同时提供 leanback-armeabi_v7a.apk 与 leanback-arm64_v8a.apk。
 #
 # 桌面显示名约定（用户 2026-11-13 确立后当日又调整）：两架构桌面名**统一为「JMGO 兼容版」**，
 # 不再按 32/64 区分（两个架构包名同为 com.jmgo.android.tv，同一设备只会装其一，无需靠桌面名区分）。
@@ -43,7 +43,7 @@ permissions:
 
 env:
   UPSTREAM_REPO: FongMi/Release
-  UPSTREAM_TAG: '5.9.0'
+  UPSTREAM_TAG: '5.9.3'
   OLD_PKG_NAME: 'com.fongmi.android.tv'
   NEW_PKG_NAME: 'com.jmgo.android.tv'
   BUILD_TOOLS: '34.0.0'
@@ -130,7 +130,7 @@ jobs:
           echo "RESIGN_ALIAS=$ALIAS" >> "$GITHUB_ENV"
           echo "keystore ok; alias=$ALIAS"
 
-      - name: Download official leanback 5.9.0 (both ABIs)
+      - name: Download official leanback 5.9.3 (both ABIs)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -241,6 +241,27 @@ jobs:
                                  lambda m: m.group(1) + LABEL + m.group(2), s)
               open(M, 'w', encoding='utf-8').write(new_s)
               print('manifest label ->', LABEL, 'count:', n)
+
+          # 检查更新地址：把 FongMi 官方 releases API 改指向本仓库。
+          # 实测 5.9.3 官方包 dex 里是完整单行字符串（smali const-string）：
+          #   https://api.github.com/repos/FongMi/Release/releases?per_page=100
+          # 这里做严格断言：必须命中且恰好 1 处，否则中止，避免发布一个「更新功能半坏」的包。
+          UPDATE_OLD = 'https://api.github.com/repos/FongMi/Release/releases?per_page=100'
+          UPDATE_NEW = 'https://api.github.com/repos/Inliang/tvbox/releases?per_page=100'
+          smali_files = glob.glob(ROOT + '/smali*/**/*.smali', recursive=True)
+          total = 0
+          for f in smali_files:
+              s = open(f, encoding='utf-8').read()
+              if UPDATE_OLD not in s:
+                  continue
+              c = s.count(UPDATE_OLD)
+              open(f, 'w', encoding='utf-8').write(s.replace(UPDATE_OLD, UPDATE_NEW))
+              total += c
+              print('update url patched in', f, 'count:', c)
+          if total != 1:
+              print('::error::expected exactly 1 update URL in smali, found', total)
+              sys.exit(1)
+          print('update URL ->', UPDATE_NEW, 'total:', total)
           PY
 
           cat > /tmp/strip_attr.py <<'PY'
@@ -254,8 +275,8 @@ jobs:
 
           # arch spec: abi|deliverable|label
           SPECS=(
-            "armeabi_v7a|JMGO-Compatible-5.9.0-horizontal-ui.apk|JMGO 兼容版"
-            "arm64_v8a|JMGO-Compatible-5.9.0-horizontal-ui-arm64.apk|JMGO 兼容版"
+            "armeabi_v7a|JMGO-Compatible-5.9.3-horizontal-ui.apk|JMGO 兼容版"
+            "arm64_v8a|JMGO-Compatible-5.9.3-horizontal-ui-arm64.apk|JMGO 兼容版"
           )
           for spec in "${SPECS[@]}"; do
             IFS='|' read -r ABI DELIVER LABEL <<< "$spec"
@@ -353,11 +374,60 @@ jobs:
           name: JMGO兼容版
           fail_on_unmatched_files: true
           body: |
-            - 新增：升级到 FongMi 5.9.0 上游包。
+            - 新增：升级到 FongMi 5.9.3 上游包。
             - 修复：首页横条按钮图标与文字居中显示。
             - 优化：32 位与 64 位在同一 Release 发布，桌面名统一「JMGO 兼容版」。
           files: |
-            ${{ github.workspace }}/jmgo-out/JMGO-Compatible-5.9.0-horizontal-ui.apk
-            ${{ github.workspace }}/jmgo-out/JMGO-Compatible-5.9.0-horizontal-ui-arm64.apk
+            ${{ github.workspace }}/jmgo-out/JMGO-Compatible-5.9.3-horizontal-ui.apk
+            ${{ github.workspace }}/jmgo-out/JMGO-Compatible-5.9.3-horizontal-ui-arm64.apk
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # 更新源 Release：让改造后的 app「检查更新」能读本仓库。
+      # 协议约束（来自 FongMi/TV Github.java + Updater.java）：
+      #   - tag 必须是 x.y.z 三段版本号 -> 用 ${UPSTREAM_TAG}=5.9.3
+      #   - 资产名必须是 FLAVOR-ABI.apk -> leanback-armeabi_v7a.apk / leanback-arm64_v8a.apk
+      #   - app 当前 versionName 就是 5.9.3，候选版本号不「更大」-> 判定已是最新，不会提示升级到官方包
+      # 命名与「推送新版不覆盖旧版」规则：若 tag 已存在则整步跳过，绝不覆盖已发布 Release。
+      - name: Check update-source tag availability
+        if: github.event_name == 'workflow_dispatch'
+        id: updtag
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -uo pipefail
+          if curl -fsS -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+                "https://api.github.com/repos/$GITHUB_REPOSITORY/releases/tags/${UPSTREAM_TAG}" >/dev/null 2>&1; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+            echo "update-source tag ${UPSTREAM_TAG} already exists -> skip (never overwrite a published release)"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+            echo "update-source tag ${UPSTREAM_TAG} is free -> will publish"
+          fi
+
+      - name: Stage update-source assets with official filenames
+        if: github.event_name == 'workflow_dispatch' && steps.updtag.outputs.exists == 'false'
+        run: |
+          set -euo pipefail
+          mkdir -p "$OUT_DIR/update-source"
+          cp -f "$OUT_DIR/JMGO-Compatible-${UPSTREAM_TAG}-horizontal-ui.apk" \
+                "$OUT_DIR/update-source/leanback-armeabi_v7a.apk"
+          cp -f "$OUT_DIR/JMGO-Compatible-${UPSTREAM_TAG}-horizontal-ui-arm64.apk" \
+                "$OUT_DIR/update-source/leanback-arm64_v8a.apk"
+          ls -l "$OUT_DIR/update-source"
+
+      - name: Publish update-source Release (tag = upstream version, official asset names)
+        if: github.event_name == 'workflow_dispatch' && steps.updtag.outputs.exists == 'false'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.UPSTREAM_TAG }}
+          name: 更新源-${{ env.UPSTREAM_TAG }}
+          fail_on_unmatched_files: true
+          body: |
+            - 新增：本仓库 app 检查更新数据源，资产名对齐 FongMi 更新协议。
+            - 内容：UI 横条改造版（32/64 位），非官方原包。
+          files: |
+            ${{ github.workspace }}/jmgo-out/update-source/leanback-armeabi_v7a.apk
+            ${{ github.workspace }}/jmgo-out/update-source/leanback-arm64_v8a.apk
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
