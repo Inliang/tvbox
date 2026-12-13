@@ -384,6 +384,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       # 更新源 Release：让改造后的 app「检查更新」能读本仓库。
+      # 标题与其它通道统一为「JMGO兼容版」，不另起特殊名字。
       # 协议约束（来自 FongMi/TV Github.java + Updater.java）：
       #   - tag 必须是 x.y.z 三段版本号 -> 用 ${UPSTREAM_TAG}=5.9.3
       #   - 资产名必须是 FLAVOR-ABI.apk -> leanback-armeabi_v7a.apk / leanback-arm64_v8a.apk
@@ -421,7 +422,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ env.UPSTREAM_TAG }}
-          name: 更新源-${{ env.UPSTREAM_TAG }}
+          name: JMGO兼容版
           fail_on_unmatched_files: true
           body: |
             - 新增：本仓库 app 检查更新数据源，资产名对齐 FongMi 更新协议。
