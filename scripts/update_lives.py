@@ -111,6 +111,10 @@ EXTRA_UPSTREAMS = [
     f"{RAW}/suxuang/myIPTV/main/ipv4.m3u",
     f"{RAW}/YanG-1989/m3u/main/Gather.m3u",
     f"{RAW}/zwc456baby/iptv_alive/master/live.m3u",
+    # CCSH/IPTV：每日自动采集+测速的公网聚合源（约 4800 条 http/https），
+    # 与现有中文源互补、频道命名兼容；只进候选池，经我方探测与错标清洗后
+    # 并入 live-all / live-fast，不新增独立分组。（2026-12-13 接入）
+    f"{RAW}/CCSH/IPTV/main/live.m3u",
 ]
 
 SPEED_FILE = ROOT / "data" / "live_speed.json"
