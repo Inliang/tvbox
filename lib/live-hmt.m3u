@@ -18,15 +18,13 @@ https://cdn3.indevs.in/stream/tvb/tvbp/
 #EXTINF:-1 tvg-id="TVBPlus" tvg-name="TVBPlus" group-title="港澳台频道",TVBPlus
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
 #EXTINF:-1 tvg-id="TVBS" tvg-name="TVBS" group-title="港澳台频道",TVBS
-http://62.210.89.250:24696/?id=3f1552c7596f1f9a
-#EXTINF:-1 tvg-id="TVBS" tvg-name="TVBS" group-title="港澳台频道",TVBS
-http://ktpremium.world:2095/live/80996723/20332/870537.ts
+http://4gtv.cnlive.club/channel/58f128b2/index.m3u8?q=1782639885837
 #EXTINF:-1 tvg-id="TVBS Asia" tvg-name="TVBS Asia" group-title="港澳台频道",TVBS Asia
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" group-title="港澳台频道",TVBS亚洲
 http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" group-title="港澳台频道",TVBS亚洲
-http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
+http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 #EXTINF:-1 tvg-id="TVBS新闻台" tvg-name="TVBS新闻台" group-title="港澳台频道",TVBS新闻台
 https://www.youtube.com/watch?v=nwA45bxgs8Y
 #EXTINF:-1 tvg-id="TVBS新闻台" tvg-name="TVBS新闻台" group-title="港澳台频道",TVBS新闻台
@@ -36,7 +34,7 @@ http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 #EXTINF:-1 tvg-id="TVB星河" tvg-name="TVB星河" group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/TVB%E6%98%9F%E6%B2%B3.png",TVB星河
 http://r.jdshipin.com/Voac4
 #EXTINF:-1 tvg-id="TVB星河" tvg-name="TVB星河" group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/TVB%E6%98%9F%E6%B2%B3.png",TVB星河
-https://cdn6.cc.cd/163189/tvbxh
+https://cdn3.indevs.in/stream/live/tvbxh/
 #EXTINF:-1 tvg-id="TVB经典台" tvg-name="TVB经典台" group-title="港澳台频道",TVB经典台
 https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 #EXTINF:-1 tvg-id="TVB翡翠台" tvg-name="TVB翡翠台" group-title="港澳台频道",TVB翡翠台
@@ -49,70 +47,60 @@ http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 #EXTINF:-1 tvg-id="ViuTV" tvg-name="ViuTV" group-title="港澳台频道",ViuTV
 http://r.jdshipin.com/vSJvl
-#EXTINF:-1 tvg-id="三立台湾台" tvg-name="三立台湾台" group-title="港澳台频道",三立台湾台
-http://62.210.89.250:24696/?id=b87c492c20f77b5b
-#EXTINF:-1 tvg-id="三立戏剧" tvg-name="三立戏剧" group-title="港澳台频道",三立戏剧
-http://62.210.89.250:24696/?id=d1d7e3d85eb9db53
 #EXTINF:-1 tvg-id="三立戏剧" tvg-name="三立戏剧" group-title="港澳台频道",三立戏剧
 http://61.221.215.25:8800/hls/41/index.m3u8
 #EXTINF:-1 tvg-id="三立新闻台" tvg-name="三立新闻台" group-title="港澳台频道",三立新闻台
-https://www.youtube.com/watch?v=ZSKIiW54rtQ
-#EXTINF:-1 tvg-id="三立新闻台" tvg-name="三立新闻台" group-title="港澳台频道",三立新闻台
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
-#EXTINF:-1 tvg-id="三立综合台" tvg-name="三立综合台" group-title="港澳台频道",三立综合台
-http://62.210.89.250:24696/?id=7fafb4b03bd4aa93
+#EXTINF:-1 tvg-id="三立新闻台" tvg-name="三立新闻台" group-title="港澳台频道",三立新闻台
+https://www.youtube.com/watch?v=ZSKIiW54rtQ
 #EXTINF:-1 tvg-id="三立综合台" tvg-name="三立综合台" group-title="港澳台频道",三立综合台
 http://4gtv.cnlive.club/channel/45c7d3e3/index.m3u8?q=1782639885837
+#EXTINF:-1 tvg-id="三立综合台" tvg-name="三立综合台" group-title="港澳台频道",三立综合台
+https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
 #EXTINF:-1 tvg-id="东森幼幼台" tvg-name="东森幼幼台" group-title="港澳台频道",东森幼幼台
 http://62.210.89.250:24696/?id=c1e9f8f44748a771
 #EXTINF:-1 tvg-id="东森戏剧台" tvg-name="东森戏剧台" group-title="港澳台频道",东森戏剧台
-http://62.210.89.250:24696/?id=760a933efeb1d800
-#EXTINF:-1 tvg-id="东森新闻台" tvg-name="东森新闻台" group-title="港澳台频道",东森新闻台
-https://my5353.com/dsxw
+https://cdn.qd.je/163189.php?id=dsxj
 #EXTINF:-1 tvg-id="东森新闻台" tvg-name="东森新闻台" group-title="港澳台频道",东森新闻台
 http://211.72.174.95:8138/0.ts
+#EXTINF:-1 tvg-id="东森新闻台" tvg-name="东森新闻台" group-title="港澳台频道",东森新闻台
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=524d539ec5fb663b&t=698309241824177859&line=0&token=xxx
 #EXTINF:-1 tvg-id="东森洋片台" tvg-name="东森洋片台" group-title="港澳台频道",东森洋片台
-http://62.210.89.250:24696/?id=dbf0177a68e4fbd7
-#EXTINF:-1 tvg-id="东森洋片台" tvg-name="东森洋片台" group-title="港澳台频道",东森洋片台
-https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
+https://cdn.qd.je/163189.php?id=dsyp
+#EXTINF:-1 tvg-id="东森电影台" tvg-name="东森电影台" group-title="港澳台频道",东森电影台
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=1e378f2d1a49befa&t=318703684203160896&line=0&token=xxx
 #EXTINF:-1 tvg-id="东森电影台" tvg-name="东森电影台" group-title="港澳台频道",东森电影台
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=1e378f2d1a49befa&t=599621670033330594&line=2&token=xxx
-#EXTINF:-1 tvg-id="东森电影台" tvg-name="东森电影台" group-title="港澳台频道",东森电影台
-https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
+#EXTINF:-1 tvg-id="东森综合台" tvg-name="东森综合台" group-title="港澳台频道",东森综合台
+https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
 #EXTINF:-1 tvg-id="东森美洲卫视" tvg-name="东森美洲卫视" group-title="港澳台频道",东森美洲卫视
 http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
 #EXTINF:-1 tvg-id="东森美洲卫视" tvg-name="东森美洲卫视" group-title="港澳台频道",东森美洲卫视
 http://38.64.72.148/hls/modn/list/2015/playlist.m3u8
 #EXTINF:-1 tvg-id="东森财经新闻台" tvg-name="东森财经新闻台" group-title="港澳台频道",东森财经新闻台
-https://www.youtube.com/watch?v=AEBeWMM1atA
-#EXTINF:-1 tvg-id="东森财经新闻台" tvg-name="东森财经新闻台" group-title="港澳台频道",东森财经新闻台
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
+#EXTINF:-1 tvg-id="东森财经新闻台" tvg-name="东森财经新闻台" group-title="港澳台频道",东森财经新闻台
+https://www.youtube.com/watch?v=AEBeWMM1atA
 #EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" group-title="港澳台频道",东森超视
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 #EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" group-title="港澳台频道",东森超视
 http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8
 #EXTINF:-1 tvg-id="中天亚洲台" tvg-name="中天亚洲台" group-title="港澳台频道",中天亚洲台
-http://62.210.89.250:24696/?id=5010b88f78cd0466
-#EXTINF:-1 tvg-id="中天亚洲台" tvg-name="中天亚洲台" group-title="港澳台频道",中天亚洲台
 http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:F2:0F:96&channelId=133119
 #EXTINF:-1 tvg-id="中天娱乐台" tvg-name="中天娱乐台" group-title="港澳台频道",中天娱乐台
 http://62.210.89.250:24696/?id=982c5ba95b8b714d
 #EXTINF:-1 tvg-id="中天新闻台" tvg-name="中天新闻台" group-title="港澳台频道",中天新闻台
-https://www.youtube.com/watch?v=vr3XyVCR4T0
+https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
 #EXTINF:-1 tvg-id="中天新闻台" tvg-name="中天新闻台" group-title="港澳台频道",中天新闻台
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
-#EXTINF:-1 tvg-id="中天综合台" tvg-name="中天综合台" group-title="港澳台频道",中天综合台
-http://62.210.89.250:24696/?id=d0919b3ce1bcc9a0
-#EXTINF:-1 tvg-id="中天综合台" tvg-name="中天综合台" group-title="港澳台频道",中天综合台
-http://ktpremium.world:2095/live/80996723/20332/1003299.ts
+https://www.youtube.com/watch?v=vr3XyVCR4T0
 #EXTINF:-1 tvg-id="中视" tvg-name="中视" group-title="港澳台频道",中视
-http://62.210.89.250:24696/?id=57d3d6ca11d35ecd
+http://211.72.174.95:8113/0.ts
 #EXTINF:-1 tvg-id="中视" tvg-name="中视" group-title="港澳台频道",中视
-http://37.27.111.214:8080/live/7/hls.m3u8
-#EXTINF:-1 tvg-id="中视新闻" tvg-name="中视新闻" group-title="港澳台频道",中视新闻
-https://www.youtube.com/watch?v=TCnaIE_SAtM
+http://4gtv.cnlive.club/channel/n722644d8/index.m3u8?q=1782639885837
 #EXTINF:-1 tvg-id="中视新闻" tvg-name="中视新闻" group-title="港澳台频道",中视新闻
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
+#EXTINF:-1 tvg-id="中视新闻" tvg-name="中视新闻" group-title="港澳台频道",中视新闻
+https://www.youtube.com/watch?v=TCnaIE_SAtM
 #EXTINF:-1 tvg-id="中视经典" tvg-name="中视经典" group-title="港澳台频道",中视经典
 http://167.88.62.43:64008/0.ts
 #EXTINF:-1 tvg-id="中视经典" tvg-name="中视经典" group-title="港澳台频道",中视经典
@@ -134,9 +122,9 @@ https://cdn.qd.je/163189.php?id=fhzw
 #EXTINF:-1 tvg-id="凤凰卫视台" tvg-name="凤凰卫视台" group-title="港澳台频道",凤凰卫视台
 http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 #EXTINF:-1 tvg-id="凤凰电影" tvg-name="凤凰电影" group-title="港澳台频道",凤凰电影
-http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="凤凰电影" tvg-name="凤凰电影" group-title="港澳台频道",凤凰电影
 http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="凤凰电影" tvg-name="凤凰电影" group-title="港澳台频道",凤凰电影
+http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png",凤凰资讯
 http://r.jdshipin.com/0Rp07
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png",凤凰资讯
@@ -160,11 +148,11 @@ http://211.72.174.95:8114/0.ts
 #EXTINF:-1 tvg-id="华视新闻" tvg-name="华视新闻" group-title="港澳台频道",华视新闻
 https://www.youtube.com/watch?v=yBL-3VU-F8Q
 #EXTINF:-1 tvg-id="华视新闻" tvg-name="华视新闻" group-title="港澳台频道",华视新闻
-http://62.210.89.250:24696/?id=93d0f426b3eccf60
+http://45.192.97.170:8880/play/1311.m3u8
 #EXTINF:-1 tvg-id="台视" tvg-name="台视" group-title="港澳台频道",台视
 http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
 #EXTINF:-1 tvg-id="台视" tvg-name="台视" group-title="港澳台频道",台视
-http://62.210.89.250:24696/?id=34eb834ceab867a6
+http://211.72.174.95:8112/0.ts
 #EXTINF:-1 tvg-id="台视新闻" tvg-name="台视新闻" group-title="港澳台频道",台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1 tvg-id="台视新闻台" tvg-name="台视新闻台" group-title="港澳台频道",台视新闻台
@@ -182,31 +170,25 @@ http://php.jdshipin.com/TVOD/iptv.php?id=mzt2
 #EXTINF:-1 tvg-id="杭州明珠" tvg-name="杭州明珠" group-title="港澳台频道",杭州明珠
 http://121.199.48.54/live1/zjhztv.m3u8?id=zjhztv2&usign=v86cak0v3OACGPqNp9J4Nw@@Referer=https://www.hoolo.tv/@@
 #EXTINF:-1 tvg-id="民视" tvg-name="民视" group-title="港澳台频道",民视
-http://37.27.111.214:8080/live/6/hls.m3u8
-#EXTINF:-1 tvg-id="民视" tvg-name="民视" group-title="港澳台频道",民视
 http://4gtv.cnlive.club/channel/n7222a63c/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="民视台湾台" tvg-name="民视台湾台" group-title="港澳台频道",民视台湾台
-http://62.210.89.250:24696/?id=0e4faf8bcfff6a08
+#EXTINF:-1 tvg-id="民视" tvg-name="民视" group-title="港澳台频道",民视
+http://37.27.111.214:8080/live/6/hls.m3u8
 #EXTINF:-1 tvg-id="民视台湾台" tvg-name="民视台湾台" group-title="港澳台频道",民视台湾台
 http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="民视影剧台" tvg-name="民视影剧台" group-title="港澳台频道",民视影剧台
-http://62.210.89.250:24696/?id=9f6bf5c055af9fb1
+#EXTINF:-1 tvg-id="民视台湾台" tvg-name="民视台湾台" group-title="港澳台频道",民视台湾台
+https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
 #EXTINF:-1 tvg-id="民视影剧台" tvg-name="民视影剧台" group-title="港澳台频道",民视影剧台
 https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
 #EXTINF:-1 tvg-id="民视新闻台" tvg-name="民视新闻台" group-title="港澳台频道",民视新闻台
-https://www.youtube.com/watch?v=ylYJSBUgaMA
+https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
 #EXTINF:-1 tvg-id="民视新闻台" tvg-name="民视新闻台" group-title="港澳台频道",民视新闻台
-http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
-#EXTINF:-1 tvg-id="民视旅游台" tvg-name="民视旅游台" group-title="港澳台频道",民视旅游台
-https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
+https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-id="民视第一台" tvg-name="民视第一台" group-title="港澳台频道",民视第一台
 http://4gtv.cnlive.club/channel/nc56ba28/index.m3u8?q=1782639885837
-#EXTINF:-1 tvg-id="民视第一台" tvg-name="民视第一台" group-title="港澳台频道",民视第一台
-https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
-#EXTINF:-1 tvg-id="民视综艺台" tvg-name="民视综艺台" group-title="港澳台频道",民视综艺台
-http://62.210.89.250:24696/?id=9ea292e4ba858132
 #EXTINF:-1 tvg-id="民视综艺台" tvg-name="民视综艺台" group-title="港澳台频道",民视综艺台
 http://45.192.97.170:8880/play/1321.m3u8
+#EXTINF:-1 tvg-id="民视综艺台" tvg-name="民视综艺台" group-title="港澳台频道",民视综艺台
+http://4gtv.cnlive.club/channel/nc46cff5/index.m3u8?q=1782639885837
 #EXTINF:-1 tvg-id="永夜星河" tvg-name="永夜星河" group-title="港澳台频道",永夜星河
 https://live.metshop.top/huya/23734169
 #EXTINF:-1 tvg-id="澳视澳门" tvg-name="澳视澳门" group-title="港澳台频道",澳视澳门
@@ -223,24 +205,16 @@ http://cdn6.163189.xyz/163189/amzy
 https://live.metshop.top/huya/29982636
 #EXTINF:-1 tvg-id="纬来体育台" tvg-name="纬来体育台" group-title="港澳台频道",纬来体育台
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=c0331d87d7f452e2&t=63773627755443505&line=0&token=xxx
-#EXTINF:-1 tvg-id="纬来戏剧台" tvg-name="纬来戏剧台" group-title="港澳台频道",纬来戏剧台
-http://62.210.89.250:24696/?id=65382ca4cc0342b3
-#EXTINF:-1 tvg-id="纬来日本台" tvg-name="纬来日本台" group-title="港澳台频道",纬来日本台
-http://62.210.89.250:24696/?id=9e61d767954cc656
-#EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台" group-title="港澳台频道",纬来电影台
-http://62.210.89.250:24696/?id=a43c228b0787d3e2
 #EXTINF:-1 tvg-id="纬来电影台" tvg-name="纬来电影台" group-title="港澳台频道",纬来电影台
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=fc7ad76c4c1e4938&t=571723351199299738&line=1&token=xxx
 #EXTINF:-1 tvg-id="纬来精彩台" tvg-name="纬来精彩台" group-title="港澳台频道",纬来精彩台
 http://61.221.215.25:8800/hls/48/index.m3u8
 #EXTINF:-1 tvg-id="纬来精采" tvg-name="纬来精采" group-title="港澳台频道",纬来精采
 http://61.221.215.25:8800/hls/48/index.m3u8
-#EXTINF:-1 tvg-id="纬来综合台" tvg-name="纬来综合台" group-title="港澳台频道",纬来综合台
-http://62.210.89.250:24696/?id=a7a383ea31dc308f
-#EXTINF:-1 tvg-id="纬来育乐台" tvg-name="纬来育乐台" group-title="港澳台频道",纬来育乐台
-http://62.210.89.250:24696/?id=93591d02f490f58c
 #EXTINF:-1 tvg-id="纬来育乐台" tvg-name="纬来育乐台" group-title="港澳台频道",纬来育乐台
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=74cc4c3b644c367a&t=447241286617493388&line=1&token=xxx
+#EXTINF:-1 tvg-id="纬来育乐台" tvg-name="纬来育乐台" group-title="港澳台频道",纬来育乐台
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=74cc4c3b644c367a&t=1035051657398557069&line=0&token=xxx
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png",翡翠台
 http://r.jdshipin.com/qClQf
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png",翡翠台
